@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>修羅場Pのおもちゃ箱</title>
+    <link>https://shurabap.channel/</link>
+    <atom:link href="https://shurabap.channel/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Hal@修羅場P(Hal@shurabaP)の新着作品とお知らせ</description>
+    <language>ja</language>
+    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>お知らせ: サイトをお試し公開しました</title>
+      <link>https://shurabap.channel/news/#2026-12-06-trial-open</link>
+      <guid isPermaLink="true">https://shurabap.channel/news/#2026-12-06-trial-open</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>修羅場P の作品をまとめたサイトを、お試しで公開しました。まずは Harvest と Breathe -retrieval- の 2 曲からです。ほかの曲やツールも順次追加していきます。</description>
+    </item>
+    <item>
+      <title>言の葉 - 彩りは澄み刹那を寿ぐ</title>
+      <link>https://shurabap.channel/w/kotonoha/</link>
+      <guid isPermaLink="true">https://shurabap.channel/w/kotonoha/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>一個前の動画の 15 年ぶりに動画にしました。気持ちは記憶の奥底に色あせてしまうけれど、歌うたびに想い起こされる、と言った歌です。せっかくなので動画も作ってつけてみました。</description>
+    </item>
+  </channel>
+</rss>

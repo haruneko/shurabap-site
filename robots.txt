@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shurabap.channel/sitemap-index.xml
